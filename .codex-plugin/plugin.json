@@ -1,0 +1,9 @@
+{
+  "name": "skalar-adler",
+  "version": "0.1.1",
+  "description": "SKALAR x Adler skill family: analysis lenses for literature, university and school subjects (SKALAR six questions + Adler structural reading).",
+  "author": {
+    "name": "Valeriy Pavlovich"
+  },
+  "skills": "./skills/"
+}

@@ -12,11 +12,17 @@
 | [university-skalar-adler](skalar-adler/skills/university-skalar-adler/SKILL.md) | Студенты университета без опыта предметной системы (1С/ERP и др.) | дисциплина статусов утверждений, правило вопроса «Что?» (ответ-переход «из A в B», проверка Было→Сделали→Стало), вынос оговорок из основного текста, план ответа на билет |
 | [school-skalar-adler](skalar-adler/skills/school-skalar-adler/SKILL.md) | Школьники 10 и 12 лет (все предметы, два возрастных режима) | честность к школьному источнику (условие 1:1), без домыслов, лист не решает за ученика, словарь и проверочные вопросы в приложении |
 
-## Установка (ZCode)
+## Установка
 
-Plugin Marketplace → Add → Add Plugin Marketplace → указать корень этого репозитория (каталог с `marketplace.json`) → Personal → dev-skalar-adler-local → skalar-adler → Install. Скиллы станут доступны как `skalar-adler:<имя>`.
+Один репо — три хоста; скиллы единые в `skills/<name>/SKILL.md`, на каждом хосте имена namespaced префиксом `skalar-adler:`.
 
-Конфликтов с другими плагинами нет: имена namespaced префиксом `skalar-adler:`.
+**ZCode**: Plugin Marketplace → Add → Add Plugin Marketplace → указать корень репозитория (каталог с `marketplace.json`) → Personal → dev-skalar-adler-local → skalar-adler → Install. Скиллы: `skalar-adler:<имя>`.
+
+**Claude Code**: добавить локальный маркетплейс `.claude-plugin/marketplace.json` этого репозитория (`/plugin marketplace add <путь>`), затем установить плагин `skalar-adler`. Скиллы: `skalar-adler:<имя>` (plugin-skills).
+
+**Codex CLI**: локальный маркетплейс `.agents/plugins/marketplace.json` (формат как у oh-my-codex: `source: local, path: ./`). Установить плагин `skalar-adler`; скиллы доступны по имени `skalar-adler:<имя>`.
+
+Конфликтов нет: на каждом хосте префикс `skalar-adler:` отделяет имена от любых других скиллов; репо не требует и не трогает установки oh-my-codex / oh-my-zcode.
 
 ## Канонические источники
 
@@ -30,4 +36,4 @@ Plugin Marketplace → Add → Add Plugin Marketplace → указать кор�
 
 ## Модель
 
-Скиллы — markdown-инструкции; модель не задаётся в файлах, используется модель хоста по умолчанию (GLM-5.3-Flash).
+Скиллы — markdown-инструкции; модель нигде не задаётся в файлах, используется модель хоста по умолчанию (в ZCode — GLM-5.3-Flash; в Codex/Claude — их дефолты).

@@ -3,8 +3,8 @@
   "plugins": [
     {
       "name": "skalar-adler",
-      "source": "./skalar-adler",
-      "version": "0.1.0",
+      "source": "./",
+      "version": "0.1.1",
       "description": "СКАЛАР × Адлер: линзы разбора для литературы, университетских и школьных дисциплин.",
       "displayName": "skalar-adler",
       "category": "productivity"

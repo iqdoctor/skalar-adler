@@ -1,0 +1,13 @@
+{
+  "name": "skalar-adler",
+  "plugins": [
+    {
+      "name": "skalar-adler",
+      "source": "./",
+      "version": "0.1.1",
+      "description": "SKALAR x Adler skill family: analysis lenses based on the six SKALAR questions (Kuznetsov–Nikanorov), Mortimer Adler structural reading, and source-grounded two-level self-check. Audiences: literature (12yo), university disciplines, school subjects (age modes 10/12). Skills are namespaced skalar-adler:<name>.",
+      "displayName": "skalar-adler",
+      "category": "productivity"
+    }
+  ]
+}
