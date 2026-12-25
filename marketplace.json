@@ -1,0 +1,13 @@
+{
+  "name": "dev-skalar-adler-local",
+  "plugins": [
+    {
+      "name": "skalar-adler",
+      "source": "./skalar-adler",
+      "version": "0.1.0",
+      "description": "СКАЛАР × Адлер: линзы разбора для литературы, университетских и школьных дисциплин.",
+      "displayName": "skalar-adler",
+      "category": "productivity"
+    }
+  ]
+}
